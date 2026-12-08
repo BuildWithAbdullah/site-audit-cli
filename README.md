@@ -401,3 +401,11 @@ ever read.
 ## Licence
 
 MIT. Use it, ship it, put it in your pipeline, no attribution required.
+
+---
+
+## Built by
+
+Built by **Abdullah Shabbir** at **Webwright Labs**. 100+ websites improved for speed, security and accessibility, across WordPress, Shopify, Wix, Squarespace, Webflow and React.
+
+Need this fixed on your own site? [workwithabdullah.dev](https://workwithabdullah.dev) &middot; [webwrightlabs.com](https://webwrightlabs.com)
