@@ -1,4 +1,24 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="site-audit: accessibility, Core Web Vitals, technical SEO and security headers in one command" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BuildWithAbdullah/site-audit-cli/actions/workflows/verify.yml"><img src="https://github.com/BuildWithAbdullah/site-audit-cli/actions/workflows/verify.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c6f24e?labelColor=0b0e11" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D22.12-c6f24e?labelColor=0b0e11" alt="Node 22.12 or newer">
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/by-Webwright%20Labs-c6f24e?labelColor=0b0e11" alt="Built at Webwright Labs"></a>
+</p>
+
 # site-audit-cli
+
+**What it is.** One command that audits a page for accessibility, Core Web Vitals, technical SEO and response header security, then lists the checks a machine cannot make.<br>
+**Who it is for.** Developers and agencies who want one honest report before launch, or a budget that fails the build in CI.<br>
+**Try it.** `npx github:BuildWithAbdullah/site-audit-cli https://your-site.com`
+
+<p align="center">
+  <img src=".github/assets/demo.png" alt="Terminal output of site-audit on a local test page: findings grouped by severity across all four modules, Core Web Vitals figures, and the list of checks no scanner can make." width="100%">
+</p>
+
 
 One command. Accessibility, Core Web Vitals, technical SEO and response-header
 security against the same page, in the same run, in one report.
